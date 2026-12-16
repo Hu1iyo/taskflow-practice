@@ -1,68 +1,94 @@
-# Prerequisites
-*.d
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Compiled Object files
-*.slo
-*.lo
+# Виртуальные окружения и менеджеры пакетов
+.env
+.venv
+env/
+venv/
+ENV/
+.uv/
+.pdm-build/
+
+# Тесты, линтеры и кэш
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# === C / C++ ===
+# Скомпилированные объектные файлы и библиотеки
 *.o
 *.obj
-
-# Precompiled Headers
+*.lo
+*.slo
+*.ko
 *.gch
 *.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
 *.dylib
 *.dll
-*.so.*
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
 *.a
+*.la
+*.lai
 *.lib
 
-# Executables
+# Исполняемые файлы и отладка
 *.exe
 *.out
 *.app
+*.dSYM/
+*.su
+*.idb
+*.pdb
 
-# Build directories
-[Bb]uild/
-[Bb]uild-*/
+# Папки сборки (CMake, Make, Ninja и др.)
 cmake-build-*/
-
-# CMake generated files
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
 Makefile
-install_manifest.txt
-compile_commands.json
+*.ninja
+.ninja_deps
+.ninja_log
+out/
+Debug/
+Release/
+x64/
+x86/
 
-# Temporary files
-*.tmp
-*.log
-*.bak
+# === IDE и редакторы ===
+.vscode/
+.idea/
 *.swp
+*.swo
+*~
+.vs/
+*.vcxproj.user
 
-# vcpkg
-vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+# === Операционные системы ===
+.DS_Store
+Thumbs.db
+Desktop.ini
